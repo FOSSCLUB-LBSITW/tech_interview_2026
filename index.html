@@ -1,31 +1,67 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FOSS Club Events</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <header>
     <h1>FOSS Club</h1>
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
+  <section class="hero" id="home">
     <h2>Upcoming Events</h2>
+    <p>Join exciting sessions, workshops, and tech meetups organized by FOSS Club.</p>
+  </section>
 
-
+  <section id="events" class="events-section">
+    <div class="cards-container">
       <div class="card">
-        <h3>GIT HUB Basics</h3>
+        <img src="images/event1.jpg" alt="GitHub Basics Event">
+        <h3>GitHub Basics</h3>
         <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+        <p>Learn the basics of Git and GitHub for collaboration.</p>
+        <a href="registration.html" class="btn">Register</a>
       </div>
 
+      <div class="card">
+        <img src="images/event2.jpg" alt="Open Source Workshop">
+        <h3>Open Source Workshop</h3>
+        <p class="date">April 15, 2026</p>
+        <p>Understand open source contribution workflow and best practices.</p>
+        <a href="registration.html" class="btn">Register</a>
+      </div>
+
+      <div class="card">
+        <img src="images/event3.jpg" alt="Web Development Bootcamp">
+        <h3>Web Development Bootcamp</h3>
+        <p class="date">April 20, 2026</p>
+        <p>Build responsive websites using HTML, CSS, and JavaScript.</p>
+        <a href="registration.html" class="btn">Register</a>
+      </div>
+
+      <div class="card">
+        <img src="images/event4.jpg" alt="Linux Essentials Session">
+        <h3>Linux Essentials</h3>
+        <p class="date">April 25, 2026</p>
+        <p>Explore Linux commands, file systems, and terminal basics.</p>
+        <a href="registration.html" class="btn">Register</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>Email: fossclub@lbsitw.ac.in</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Location: LBS Institute of Technology for Women, Trivandrum</p>
+  </section>
 </body>
 </html>
