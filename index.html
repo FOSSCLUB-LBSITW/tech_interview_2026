@@ -1,31 +1,113 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FOSS Club Events</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <header>
-    <h1>FOSS Club</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <h1 class="logo">FOSS Club</h1>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-    <h2>Upcoming Events</h2>
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <p class="tagline">Explore. Build. Contribute.</p>
+      <h2>Upcoming Tech Events</h2>
+      <p class="hero-text">
+        Join exciting sessions, workshops, and community meetups organized by
+        FOSS Club. Learn new skills, collaborate with peers, and contribute to
+        open source.
+      </p>
+    </div>
+  </section>
 
-
-      <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+  <main class="container">
+    <section id="events" class="events-section">
+      <div class="section-heading">
+        <h2>Featured Events</h2>
+        <p>Register for upcoming sessions and be part of the community.</p>
       </div>
 
+      <div class="cards-container">
+        <article class="card">
+          <img src="images/git1.jpg" alt="Students learning GitHub in a workshop" />
+          <div class="card-content">
+            <h3>GitHub Basics</h3>
+            <p class="date">April 10, 2026</p>
+            <p>
+              Learn the basics of Git and GitHub, including repositories,
+              commits, branching, and collaboration workflow.
+            </p>
+            <a href="registration.html" class="btn">Register</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/git2.jpg" alt="Students discussing open source projects" />
+          <div class="card-content">
+            <h3>Open Source Workshop</h3>
+            <p class="date">April 15, 2026</p>
+            <p>
+              Understand how open source communities work and learn how to make
+              your first contribution confidently.
+            </p>
+            <a href="registration.html" class="btn">Register</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/git3.jpg" alt="Students building websites on laptops" />
+          <div class="card-content">
+            <h3>Web Development Bootcamp</h3>
+            <p class="date">April 20, 2026</p>
+            <p>
+              Build responsive websites with HTML, CSS, and JavaScript in a
+              hands-on beginner-friendly session.
+            </p>
+            <a href="registration.html" class="btn">Register</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/git4.jpg" alt="Linux terminal session on a projector" />
+          <div class="card-content">
+            <h3>Linux Essentials</h3>
+            <p class="date">April 25, 2026</p>
+            <p>
+              Explore important Linux commands, terminal usage, file systems,
+              and the basics every developer should know.
+            </p>
+            <a href="registration.html" class="btn">Register</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-heading">
+        <h2>Contact Us</h2>
+        <p>Reach out for event updates, queries, and collaborations.</p>
+      </div>
+
+      <div class="contact-box">
+        <p><strong>Email:</strong> fossclub@lbsitw.ac.in</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> LBS Institute of Technology for Women, Thiruvananthapuram</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 FOSS Club. Built for the Tech Interview Challenge.</p>
+  </footer>
 </body>
 </html>
