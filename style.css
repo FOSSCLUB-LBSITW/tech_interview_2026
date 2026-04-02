@@ -57,3 +57,14 @@ button {
   cursor: pointer;
 }
 
+.events-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+
+}
+
+.card img {
+  width: 100%;
+}
