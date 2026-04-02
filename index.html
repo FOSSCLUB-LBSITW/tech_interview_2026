@@ -1,8 +1,8 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FOSS Club Events</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,20 +12,78 @@
     <h1>FOSS Club</h1>
     <nav>
       <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
+  <section id="events">
     <h2>Upcoming Events</h2>
-
+    <div class="cards-wrap">
 
       <div class="card">
+        <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=180&fit=crop" alt="github event">
         <h3>GIT HUB Basics</h3>
         <p class="date">April 10, 2026</p>
         <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+        <a href="register.html" target="_blank"><button>Register</button></a>
       </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=180&fit=crop" alt="linux event">
+        <h3>Linux Workshop</h3>
+        <p class="date">April 17, 2026</p>
+        <p>Introduction to Linux and command line basics</p>
+        <a href="register.html" target="_blank"><button>Register</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&h=180&fit=crop" alt="hackathon">
+        <h3>Hackathon 2026</h3>
+        <p class="date">April 24, 2026</p>
+        <p>Build something cool in 12 hours with your team</p>
+        <a href="register.html" target="_blank"><button>Register</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=180&fit=crop" alt="web dev">
+        <h3>Web Dev Basics</h3>
+        <p class="date">May 3, 2026</p>
+        <p>HTML, CSS and JS for beginners</p>
+        <a href="register.html" target="_blank"><button>Register</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=400&h=180&fit=crop" alt="python">
+        <h3>Python Basics</h3>
+        <p class="date">May 10, 2026</p>
+        <p>Getting started with Python programming</p>
+        <a href="register.html" target="_blank"><button>Register</button></a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <p>Email: fossclub@lbsitw.ac.in</p>
+        <p>Location: LBS Institute of Technology for Women, Thiruvananthapuram</p>
+        <p>Instagram: @fossclub_lbsitw</p>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>FOSS Club LBSITW &copy; 2026</p>
+  </footer>
 
 </body>
 </html>
