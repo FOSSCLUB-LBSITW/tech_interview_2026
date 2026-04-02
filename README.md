@@ -18,7 +18,7 @@ Niveditha S
 ## Workflow: How to Clone and Contribute
 
 ### 1.Fork the Repository
-- GO to the original repository
+- Go to the original repository
 - Click the **Fork** button
 
 ### 2. Clone to Local System
