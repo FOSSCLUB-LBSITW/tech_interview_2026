@@ -70,6 +70,12 @@ git push origin foss-events-update
 ```
 Create pull request.
 
+Deploy the page using github pages
+---
+Live website available on:
+```
+https://asamsabm.github.io/tech_interview_2026/
+```
 Submitted by
     Asamsa B M
 ---
