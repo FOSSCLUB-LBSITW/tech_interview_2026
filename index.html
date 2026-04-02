@@ -1,31 +1,181 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>FOSS Club Events</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FOSS Club — LBS Institute of Technology for Women</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header>
-    <h1>FOSS Club</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
-    </nav>
-  </header>
+  <!-- Shreya Ajith, LBSITW 2026 -->
 
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">
+      <img src="foss-logo.png" alt="FOSS Club" class="nav-logo" />
+      <span>FOSS Club</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Free &amp; Open Source<br/>Software Club</h1>
+      <p>We are the FOSS Club of LBS Institute of Technology for Women, Thiruvananthapuram. We host workshops, hackathons and hands-on sessions to help students get into open source.</p>
+      <a href="#events" class="btn">View Events</a>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section class="events-section" id="events">
     <h2>Upcoming Events</h2>
+    <p class="section-sub">All events are free and open to LBSITW students.</p>
 
+    <div class="cards-grid">
 
       <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80"
+               alt="Git and GitHub workshop" loading="lazy" />
+          <span class="card-tag">Workshop</span>
+        </div>
+        <div class="card-body">
+          <p class="card-date">April 10, 2026</p>
+          <h3>Git &amp; GitHub Basics</h3>
+          <p>Learn version control from scratch. We'll cover branching, merging and how to actually collaborate on GitHub without messing things up.</p>
+          <a href="register.html" class="card-btn">Register</a>
+        </div>
       </div>
 
+      <div class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=600&q=80"
+               alt="Linux terminal" loading="lazy" />
+          <span class="card-tag">Bootcamp</span>
+        </div>
+        <div class="card-body">
+          <p class="card-date">April 17, 2026</p>
+          <h3>Linux CLI Bootcamp</h3>
+          <p>Stop being scared of the terminal. This one's hands-on — you'll write shell scripts and actually understand what you're doing.</p>
+          <a href="register.html" class="card-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600&q=80"
+               alt="Hackathon" loading="lazy" />
+          <span class="card-tag">Hackathon</span>
+        </div>
+        <div class="card-body">
+          <p class="card-date">May 3, 2026</p>
+          <h3>FOSS Hackathon 2026</h3>
+          <p>24 hours, open source tools only, real prizes. Build something that actually matters with your team and ship it.</p>
+          <a href="register.html" class="card-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80"
+               alt="AI tools talk" loading="lazy" />
+          <span class="card-tag">Talk</span>
+        </div>
+        <div class="card-body">
+          <p class="card-date">May 10, 2026</p>
+          <h3>Open Source AI Tools</h3>
+          <p>Hugging Face, Ollama, LangChain — run AI models on your own machine. No paid APIs, no cloud dependency.</p>
+          <a href="register.html" class="card-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80"
+               alt="Web dev workshop" loading="lazy" />
+          <span class="card-tag">Workshop</span>
+        </div>
+        <div class="card-body">
+          <p class="card-date">May 17, 2026</p>
+          <h3>Web Dev with FOSS Stack</h3>
+          <p>Build and deploy a real site using HTML, CSS, JS and GitHub Pages. Everything free, everything open source.</p>
+          <a href="register.html" class="card-btn">Register</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+
+      <div class="contact-left">
+        <h2>Get in Touch</h2>
+        <p>Have questions about our events or want to get involved? Reach out to us!</p>
+
+        <ul class="contact-list">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:fossclub@lbsitw.ac.in">fossclub@lbsitw.ac.in</a>
+          </li>
+          <li>
+            <strong>Location</strong>
+            <span>LBS Institute of Technology for Women,<br>Thiruvananthapuram, Kerala — 695012</span>
+          </li>
+          <li>
+            <strong>GitHub</strong>
+            <a href="https://github.com/FOSSCLUB-LBSITW" target="_blank" rel="noopener">github.com/FOSSCLUB-LBSITW</a>
+          </li>
+          <li>
+            <strong>Instagram</strong>
+            <a href="https://www.instagram.com/foss_club_lbsitw/" target="_blank" rel="noopener">@foss_club_lbsitw</a>
+          </li>
+          <li>
+            <strong>LinkedIn</strong>
+            <a href="https://www.linkedin.com/company/foss-club-lbsitw/" target="_blank" rel="noopener">FOSS Club LBSITW</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-right">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" placeholder="Your name" required autocomplete="off"/>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" placeholder="your@email.com" required autocomplete="off"/>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="What's this about?" required/>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" id="submitBtn">Send Message</button>
+          <p class="form-success" id="formSuccess">Message sent! We'll get back to you soon.</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <img src="foss-logo.png" alt="FOSS Club" class="nav-logo" />
+    <p>LBS Institute of Technology for Women &nbsp;·&nbsp; © 2026</p>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
