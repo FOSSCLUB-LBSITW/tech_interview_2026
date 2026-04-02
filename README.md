@@ -34,7 +34,7 @@ WORKFLOW: HOW TO CLONE AND CONTRIBUTE
 1. Fork the Repository
 
 -Navigate to the official repository  
- Click on the **Fork** button (top right)  
+ Click on the Fork button (top right)  
 
  2. Clone to Your Local System
 ```
@@ -45,13 +45,12 @@ git clone https://github.com/FOSSCLUB-LBSITW/tech_interview_2026.git
 cd tech_interview_2026
 ```
 3. Make Changes
-
+---
 Open the project in VS Code
 ```
     code .
 ```
 Edit files like index.html, style.css, etc.
-Add new features and made required changes.
 
 4. Add, Commit, and Push
 ```
