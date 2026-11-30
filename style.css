@@ -1,3 +1,4 @@
+
 /* style.css */
 body {
   margin: 0;
@@ -24,12 +25,12 @@ nav a:hover {
   text-decoration: underline;
 }
 
-.events {
+#events {
   padding: 30px;
   text-align: center;
 }
 
-.events h2 {
+#events h2 {
   margin-bottom: 20px;
 }
 
@@ -43,18 +44,10 @@ nav a:hover {
   text-align: left;
 }
 
-
 .events-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-}
-
-.card {
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    padding: 15px;
-    overflow: hidden;
 }
 
 .card img {
@@ -62,6 +55,12 @@ nav a:hover {
     height: 180px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+#contact {
+    background-color: #1e293b;
+    color: white;
+    padding: 30px;
 }
 
 @media (max-width: 768px) {
@@ -76,11 +75,6 @@ nav a:hover {
     }
 }
 
-
-
-
-
-/* Button */
 button {
   margin-top: 10px;
   padding: 8px 12px;
@@ -91,3 +85,26 @@ button {
   cursor: pointer;
 }
 
+.registration-container {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.registration-container button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.registration-container button:hover {
+    background-color: #334155;
+}
