@@ -3,7 +3,8 @@
 A website modified for LBSITW FOSS Club to show events and workshops. 
 
 ## Submitted By
-**[Drisya]**
+**Drisya**
+**S3 IT**
 
 ## Technologies Used
 - HTML5
