@@ -1,31 +1,67 @@
 <!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <title>FOSS Club Events</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <header>
     <h1>FOSS Club</h1>
     <nav>
       <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-    <h2>Upcoming Events</h2>
+  <h2>Upcoming Events</h2>
 
+  <div class="events" id="events">
+    <div class="card">
+      <h3>GIT HUB Basics</h3>
+      <img src="https://placehold.co/300x200?text=GitHub" alt="GitHub workshop">
+      <p class="date">April 10, 2026</p>
+      <p>Learn basics of GIT HUB</p>
+      <button onclick="window.location.href='register.html'">Register</button>
+    </div>
 
-      <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
-      </div>
+    <div class="card">
+      <h3>Web Development</h3>
+      <img src="https://placehold.co/300x200?text=Web+Development" alt="Web Development">
+      <p class="date">April 15, 2026</p>
+      <p>Learn HTML and CSS basics.</p>
+      <button onclick="window.location.href='register.html'">Register</button>
+    </div>
+
+    <div class="card">
+      <h3>Open Source Meetup</h3>
+      <img src="https://placehold.co/300x200?text=Open+Source" alt="Open Source">
+      <p class="date">April 20, 2026</p>
+      <p>Discover open source projects.</p>
+      <button onclick="window.location.href='register.html'">Register</button>
+    </div>
+
+    <div class="card">
+      <h3>Tech Talk</h3>
+      <img src="https://placehold.co/300x200?text=Tech+Talk" alt="Tech Talk">
+      <p class="date">April 25, 2026</p>
+      <p>Explore new technologies.</p>
+      <button onclick="window.location.href='register.html'">Register</button>
+    </div>
+  </div>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Have questions about our events?</p>
+  <p>Email: fossclub@example.com</p>
+  <p>We would love to hear from you!</p>
+</section>
 
 </body>
+
 </html>
