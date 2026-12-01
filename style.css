@@ -56,4 +56,30 @@ button {
   border-radius: 5px;
   cursor: pointer;
 }
+/* Event cards layout */
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
 
+/* Event images */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Card styling */
+.card {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #1d4ed8;
+}
