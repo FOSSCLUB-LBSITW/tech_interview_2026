@@ -1,59 +1,525 @@
-/* style.css */
+/* GLOBAL STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #c7e3ff;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
 }
 
-header {
-  background-color: #1e293b;
-  color: white;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+
+/* NAVIGATION BAR */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 8%;
+    background: #0f172a;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
-nav a {
-  color: white;
-  margin-left: 15px;
-  text-decoration: none;
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
 }
 
-nav a:hover {
-  text-decoration: underline;
+.logo span,
+.footer-content h2 span {
+    color: #60a5fa;
 }
 
-.events {
-  padding: 30px;
-  text-align: center;
+.site-header nav {
+    display: flex;
+    gap: 28px;
 }
 
-.events h2 {
-  margin-bottom: 20px;
+.site-header nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
 }
+
+.site-header nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+
+    padding: 65px 10%;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #172554,
+        #1e3a8a
+    );
+
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-tag {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    margin: 20px 0;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 24px;
+
+    background: #3b82f6;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+
+/* HERO DECORATION */
+
+.hero-decoration {
+    position: relative;
+
+    width: 250px;
+    height: 250px;
+    flex: 0 0 250px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.glow-circle {
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border: 2px solid #60a5fa;
+    border-radius: 50%;
+
+    box-shadow: 0 0 40px #3b82f6;
+}
+
+.code-symbol {
+    z-index: 1;
+    font-size: 85px;
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+
+/* EVENTS SECTION */
+
+.events-section {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-tag {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #1e293b;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* EVENT GRID */
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 1000px;
+    margin: auto;
+
+    text-align: left;
+}
+
+
+/* EVENT CARDS */
 
 .card {
-  background-color: white;
-  padding: 20px;
-  margin:10px;
-  width: 250px;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  text-align: left;
+    min-width: 0;
+    background: white;
+
+    padding: 22px;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.14);
 }
 
 
+/* CATEGORY BADGES */
 
+.category {
+    display: inline-block;
 
-/* Button */
-button {
-  margin-top: 10px;
-  padding: 8px 12px;
-  border: none;
-  background-color: #3b82f6;
-  color: white;
-  border-radius: 5px;
-  cursor: pointer;
+    background: #dbeafe;
+    color: #1d4ed8;
+
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
 }
 
+
+/* EVENT IMAGES */
+
+.card img {
+    display: block;
+
+    width: 100%;
+    height: 180px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+
+/* EVENT TEXT */
+
+.card h3 {
+    color: #1e3a8a;
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.card .date {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+
+/* REGISTER BUTTON */
+
+.register-btn {
+    display: inline-block;
+
+    margin-top: 10px;
+    padding: 10px 16px;
+
+    background: #3b82f6;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background: #0f172a;
+    color: white;
+
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact-tag {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contact-section h2 {
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.contact-section > p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.contact-btn {
+    display: inline-block;
+
+    background: #3b82f6;
+    color: white;
+
+    padding: 13px 25px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.contact-info {
+    margin-top: 35px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.contact-info p {
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    background: #020617;
+    color: #94a3b8;
+
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.footer-content h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #60a5fa;
+}
+
+.copyright {
+    border-top: 1px solid #334155;
+
+    padding-top: 20px;
+    margin-top: 25px;
+
+    font-size: 13px;
+}
+
+
+/* REGISTRATION PAGE */
+
+.registration-message {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #172554,
+        #1e3a8a
+    );
+
+    color: white;
+}
+
+.registration-message h1 {
+    font-size: 36px;
+}
+
+.registration-message h2 {
+    font-size: clamp(24px, 4vw, 36px);
+}
+
+.registration-message p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 20px;
+    }
+
+    .site-header nav {
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .hero-decoration {
+        flex-basis: 200px;
+        width: 200px;
+        height: 200px;
+    }
+
+    .glow-circle {
+        width: 180px;
+        height: 180px;
+    }
+
+    .code-symbol {
+        font-size: 70px;
+    }
+
+    .events-section {
+        padding: 60px 20px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .contact-section h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
