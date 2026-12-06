@@ -1,31 +1,121 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>FOSS Club Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOSS Club | Events</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <h1>FOSS Club</h1>
+
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
+  <section class="hero" id="home">
+    <p class="tagline">LEARN • BUILD • CONTRIBUTE</p>
+    <h2>Explore. Create.<br>Connect.</h2>
+    <p>
+      Discover exciting opportunities to learn new skills,
+      explore technology and build together.
+    </p>
+    <a href="#events" class="explore-btn">Explore Events</a>
+  </section>
+
+  <section class="events" id="events">
     <h2>Upcoming Events</h2>
+    <p class="section-description">
+      Find your next learning experience.
+    </p>
 
+    <div class="event-container">
 
+      <!-- Event 1 -->
       <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+        <img
+          src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?auto=format&fit=crop&w=800&q=80"
+          alt="Laptop showing coding and development work"
+        >
+        <div class="card-content">
+          <span class="event-tag">Workshop</span>
+          <h3>Git & GitHub Basics</h3>
+          <p class="date">Beginner Friendly</p>
+          <p>Learn version control and how to collaborate on projects using Git and GitHub.</p>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
       </div>
+
+      <!-- Event 2 -->
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+          alt="Laptop with a web development workspace"
+        >
+        <div class="card-content">
+          <span class="event-tag">Workshop</span>
+          <h3>Web Wonders</h3>
+          <p class="date">HTML • CSS • JavaScript</p>
+          <p>Explore the basics of web development and create your first webpage.</p>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+          alt="Technology and cybersecurity workspace"
+        >
+        <div class="card-content">
+          <span class="event-tag">Session</span>
+          <h3>Cyber Quest</h3>
+          <p class="date">Explore Cybersecurity</p>
+          <p>Discover cybersecurity concepts and learn how to stay safe in the digital world.</p>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <!-- Event 4 -->
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80"
+          alt="Team collaborating on a technology project"
+        >
+        <div class="card-content">
+          <span class="event-tag">Challenge</span>
+          <h3>Buildathon</h3>
+          <p class="date">Create • Collaborate • Innovate</p>
+          <p>Team up, brainstorm ideas and turn creative solutions into projects.</p>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let's Connect!</h2>
+    <p>Have questions or want to know more about our events?</p>
+
+    <div class="contact-info">
+      <p>Email:
+        <a href="mailto:fossclub.lbt@gmail.com">
+          fossclub.lbt@gmail.com
+        </a>
+      </p>
+      <p>Location: LBS Institute of Technology for Women, Thiruvananthapuram</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 FOSS Club LBSITW | Learn, Share & Grow</p>
+  </footer>
 
 </body>
 </html>
