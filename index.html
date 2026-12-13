@@ -2,30 +2,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="UTF-8">
   <title>FOSS Club Events</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
   <header>
     <h1>FOSS Club</h1>
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="#"></a>Home</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
+      <button id="theme">🌙 Dark</button>
     </nav>
   </header>
+  <div class="hero">
+  <h2>Learn. Build. Share.</h2>
+  <p>Join us and explore the world of open source.</p>
+  <p id="countdown"></p>
+  <a href="#events" class="btn">Explore Events</a>
+</div>
 
-    <h2>Upcoming Events</h2>
+<section id="events"  class="events">
 
+</section>    <h2>Upcoming Events</h2>
+
+    <div class="card-grid">
+      <div class="card">
+        <img src="images/github.jpg" alt="GITHUB Basics">
+        <h3>GITHUB Basics</h3>
+        <p class="date">April 10, 2027</p>
+        <p>Learn basics of GIT HUB</p>
+<a href="register.html" class="btn">Register</a>
+      </div>
+            <div class="card">
+        <img src="images/linux.jpg" alt="Linux Workshop">
+        <h3>Linux Workshop</h3>
+        <p class="date">January 16, 2027</p>
+        <p>Get started with the Linux terminal</p>
+<a href="register.html" class="btn">Register</a>
+      </div>
 
       <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
-      </div>
+        <img src="images/webdev.jpg" alt="Web Development">
+        <h3>Web Development</h3>
+        <p class="date">February 6, 2027</p>
+        <p>Build your first web page</p>
+<a href="register.html" class="btn">Register</a>      </div>
+
+      <div class="card">
+        <img src="images/opensource.jpg" alt="Open Source Day">
+        <h3>Open Source Day</h3>
+        <p class="date">March 13, 2027</p>
+        <p>Make your first open source contribution</p>
+<a href="register.html" class="btn">Register</a>      </div>
+
+    </div>
+  </section>
+  <section class="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>Who can join the events?</summary>
+    <p>Anyone curious about open source. Beginners are welcome.</p>
+  </details>
+
+  <details>
+    <summary>Do I need coding experience?</summary>
+    <p>No. Our basic workshops start from the beginning.</p>
+  </details>
+
+  <details>
+    <summary>What should I bring?</summary>
+    <p>A laptop, a charger and your curiosity.</p>
+  </details>
+</section>
+
+<a href="#" class="top" aria-label="Back to top">↑</a>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mail to:pournamiunni2007@gmail.com">club@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/FOSSCLUB-LBSITW">FOSSCLUB-LBSITW</a></p>
+  </section>
+  <script>
+  const eventDay = new Date(2027, 0, 16); // January is 0
+  const days = Math.ceil((eventDay - new Date()) / 86400000);
+  document.getElementById('countdown').textContent =
+    days > 0 ? `⏳ ${days} days until the Linux Workshop` : 'Stay tuned for our next event!';
+
+  const themeButton = document.getElementById('theme');
+  themeButton.addEventListener('click', () => {
+    const dark = document.body.classList.toggle('dark');
+    themeButton.textContent = dark ? '☀️ Light' : '🌙 Dark';
+  });
+</script>
 
 </body>
 </html>
