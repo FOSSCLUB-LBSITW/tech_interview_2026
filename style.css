@@ -1,4 +1,3 @@
-/* style.css */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -33,18 +32,30 @@ nav a:hover {
   margin-bottom: 20px;
 }
 
+.events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
 .card {
   background-color: white;
   padding: 20px;
-  margin:10px;
+  margin: 10px;
   width: 250px;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   text-align: left;
 }
 
-
-
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
 
 /* Button */
 button {
@@ -57,3 +68,7 @@ button {
   cursor: pointer;
 }
 
+.contact {
+  padding: 30px;
+  text-align: center;
+}
