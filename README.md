@@ -1,88 +1,78 @@
 # FOSS Club Events Website
 
-This is a simple website for displaying upcoming events organised by FOSS Club. I worked on improving the existing website as part of the FOSS Club Technical Interview Challenge 2026.
+This project is an updated version of the FOSS Club events website. I made a few changes to the existing website as part of the FOSS Club Technical Interview Challenge 2026.
 
-## Submitted by
+## About Me
 
-**Nanditha P V**  
-Computer Science Engineering
+**Name:** Nanditha P V  
+**Department:** Computer Science Engineering  
+**GitHub:** [nandithapv](https://github.com/nandithapv)
 
-GitHub: [nandithapv](https://github.com/nandithapv)
-
-## Changes Made
+## Changes I Made
 
 - Added a Contact section to the website.
-- Added four event cards to display upcoming events.
-- Added an image to each event card.
-- Used CSS Flexbox/Grid to arrange the cards neatly.
-- Added a separate registration page that displays "Registrations will be opening soon" when a Register button is clicked.
+- Added four event cards for upcoming events.
+- Added images to the event cards.
+- Arranged the cards using CSS Flexbox/Grid.
+- Added a separate registration page. Clicking on a Register button opens this page, which displays the message "Registrations will be opening soon".
 
-## Technologies Used
+## Tools and Technologies
 
 - HTML
 - CSS
+- Visual Studio Code
 - Git
 - GitHub
 
-## Workflow: How to Clone and Contribute
+## How I Worked on the Project
 
-### 1. Fork the Repository
+### 1. Forking the Repository
 
-- Visit the [original repository](https://github.com/FOSSCLUB-LBSITW/tech_interview_2026).
-- Click on the **Fork** button to create a copy in your GitHub account.
+I created a fork of the [original repository](https://github.com/FOSSCLUB-LBSITW/tech_interview_2026) on my GitHub account.
 
-### 2. Clone the Repository
+### 2. Cloning the Repository
 
-Open your terminal and run:
+I cloned my fork using:
 
 ```bash
 git clone https://github.com/nandithapv/tech_interview_2026.git
 ```
 
-### 3. Navigate to the Project Folder
+### 3. Opening the Project
 
-```bash
-cd tech_interview_2026
-```
+I opened the project folder in Visual Studio Code.
 
-### 4. Make Changes
+### 4. Making Changes
 
-- Open the project in Visual Studio Code.
-- Make the required changes to the HTML and CSS files.
-- Run the website locally and check whether everything works correctly.
+I edited the HTML and CSS files and ran the website locally to check whether everything was working properly.
 
-### 5. Add, Commit and Push Changes
+### 5. Committing and Pushing Changes
 
-Add the modified files:
+I added the modified files:
 
 ```bash
 git add .
 ```
 
-Commit the changes:
+I committed the changes:
 
 ```bash
 git commit -m "Update FOSS Club events website"
 ```
 
-Push the changes to GitHub:
+I pushed the changes to my GitHub repository:
 
 ```bash
 git push origin main
 ```
 
-### 6. Create a Pull Request
+### 6. Creating a Pull Request
 
-- Open your forked repository on GitHub.
-- Go to the Pull Requests section.
-- Click **New Pull Request**.
-- Select the original repository as the base repository.
-- Add a suitable title and description.
-- Click **Create Pull Request** to submit your changes.
+After pushing the changes, I created a Pull Request to the original FOSS Club repository for review.
+
 
 ## Deployment
 
-The website will be deployed using GitHub Pages.
+The website is deployed using GitHub Pages.
 
-**Live Website:** To be added after deployment.
-
+**Live Website:** https://nandithapv.github.io/tech_interview_2026/
