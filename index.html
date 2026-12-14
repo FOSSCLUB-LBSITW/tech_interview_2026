@@ -1,31 +1,68 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>FOSS Club Events</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOSS Club Events</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <h1>FOSS Club</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
-    </nav>
-  </header>
-
-    <h2>Upcoming Events</h2>
-
-
-      <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
-      </div>
-
+<header>
+<h1>FOSS Club</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="home">
+<section id="events">
+<h2>Upcoming Events</h2>
+<div class="events-container">
+<div class="card">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Basics">
+<h3>GIT HUB Basics</h3>
+<p class="date">April 10, 2027</p>
+<p>Learn basics of GIT HUB</p>
+<a href="#register" class="btn">Register</a>
+</div>
+<div class="card">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux Workshop">
+<h3>Linux Workshop</h3>
+<p class="date">April 17, 2027</p>
+<p>Get hands-on with Linux commands and the terminal</p>
+<a href="#register" class="btn">Register</a>
+</div>
+<div class="card">
+<img src="https://cdn.simpleicons.org/opensourceinitiative/3DA639" alt="Open Source 101">
+<h3>Open Source 101</h3>
+<p class="date">April 24, 2027</p>
+<p>Make your first open source contribution</p>
+<a href="#register" class="btn">Register</a>
+</div>
+<div class="card">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="Web Dev Bootcamp">
+<h3>Web Dev Bootcamp</h3>
+<p class="date">May 2, 2027</p>
+<p>Build your first website with HTML, CSS and JS</p>
+<a href="#register" class="btn">Register</a>
+</div>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact-box">
+<p>📧 Email: fossclub@example.com</p>
+<p>📍 Location: LBSITW, Thiruvananthapuram</p>
+<p>📞 Phone: +91 12345 67890</p>
+</div>
+</section>
+</main>
+<section id="register">
+<div class="register-box">
+<h1>Registrations will be opening soon</h1>
+<a href="#events" class="btn">← Back to Events</a>
+</div>
+</section>
 </body>
 </html>
