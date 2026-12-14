@@ -1,20 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>FOSS Club Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOSS Club | LBSITW</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
+  <!-- HEADER -->
   <header>
-    <h1>FOSS Club</h1>
-    <nav>
+    <div class="logo-container">
+      <img src="foss-logo.png" alt="FOSS LBSITW Logo">
+      <h1>FOSS Club</h1>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="navbar">
       <a href="#">Home</a>
       <a href="#events">Events</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Explore. Create. Contribute.</h2>
+    <p>
+      Welcome to FOSS Club, LBSITW.
+      Discover technology, explore open source
+      and build something meaningful.
+    </p>
+    <a href="#events" class="hero-btn">Explore Events</a>
+  </section>
 
   <!-- EVENTS -->
   <section id="events">
@@ -23,35 +47,39 @@
     <div class="card-container">
 
       <div class="card">
-        <img src="https://via.placeholder.com/200">
+        <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=500"
+          alt="GitHub">
         <h3>GitHub Basics</h3>
-        <p>April 10, 2026</p>
-        <p>Learn basics of GitHub</p>
-        <a href="register.html"><button>Register</button></a>
+        <p>April 10, 2027</p>
+        <p>Learn the basics of GitHub and version control.</p>
+        <a href="register.html" class="register-btn">Register</a>
       </div>
 
       <div class="card">
-        <img src="https://via.placeholder.com/200">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+          alt="Web Development">
         <h3>Web Development</h3>
-        <p>April 15, 2026</p>
-        <p>HTML, CSS, JavaScript</p>
-        <a href="register.html"><button>Register</button></a>
+        <p>April 15, 2027</p>
+        <p>Explore HTML, CSS and JavaScript.</p>
+        <a href="register.html" class="register-btn">Register</a>
       </div>
 
       <div class="card">
-        <img src="https://via.placeholder.com/200">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500"
+          alt="Python Programming">
         <h3>Python Workshop</h3>
-        <p>April 20, 2026</p>
-        <p>Introduction to Python</p>
-        <a href="register.html"><button>Register</button></a>
+        <p>April 20, 2027</p>
+        <p>Learn programming fundamentals with Python.</p>
+        <a href="register.html" class="register-btn">Register</a>
       </div>
 
       <div class="card">
-        <img src="https://via.placeholder.com/200">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500"
+          alt="Artificial Intelligence">
         <h3>AI Basics</h3>
-        <p>April 25, 2026</p>
-        <p>Explore AI concepts</p>
-        <a href="register.html"><button>Register</button></a>
+        <p>April 25, 2027</p>
+        <p>Explore artificial intelligence and its applications.</p>
+        <a href="register.html" class="register-btn">Register</a>
       </div>
 
     </div>
@@ -60,13 +88,31 @@
   <!-- CONTACT -->
   <section id="contact">
     <h2>Contact Us</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send</button>
+    <p>Have questions? Get in touch with us!</p>
+
+    <form id="contactForm">
+      <input type="text" id="name"
+        placeholder="Your Name" required>
+
+      <input type="email" id="email"
+        placeholder="Your Email" required>
+
+      <textarea id="message"
+        placeholder="Your Message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+      <p id="formMessage" aria-live="polite"></p>
     </form>
   </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2027 FOSS Club, LBSITW. All rights reserved.</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
 
 </body>
 </html>
