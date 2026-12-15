@@ -1,31 +1,133 @@
-<!-- index.html -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>FOSS Club Events</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOSS Club | LBSITW</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>FOSS Club</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
-    </nav>
-  </header>
+    <!-- Navigation -->
+    <header>
+        <div class="logo">FOSS<span>CLUB.</span></div>
 
-    <h2>Upcoming Events</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
+    <!-- Hero section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">FOSS CLUB · LBSITW</p>
 
-      <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
-      </div>
+            <h1>Ideas are better<br>when we <span>build together.</span></h1>
+
+            <p class="hero-description">
+                Explore technology, experiment with ideas and learn
+                something new. Your next big idea could start here.
+            </p>
+
+            <a href="#events" class="hero-button">Explore Events ↓</a>
+        </div>
+
+        <div class="hero-decoration">
+            <span>&lt;/&gt;</span>
+        </div>
+    </section>
+
+    <!-- Events section -->
+    <section class="events" id="events">
+
+        <div class="section-heading">
+            <p class="tagline">LEARN SOMETHING NEW</p>
+            <h2>What's happening?</h2>
+            <p>Workshops, ideas and opportunities to grow together.</p>
+        </div>
+
+        <div class="event-container">
+
+            <!-- Event 1 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=700"
+                     alt="Laptop displaying a coding workspace">
+
+                <div class="card-content">
+                    <span class="event-label">WORKSHOP</span>
+                    <h3>Git & GitHub Basics</h3>
+                    <p>Get started with version control and learn how developers collaborate on projects.</p>
+                    <a href="registration.html" class="register-btn">Register ↗</a>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700"
+                     alt="Students collaborating around a laptop">
+
+                <div class="card-content">
+                    <span class="event-label">SESSION</span>
+                    <h3>Open Source 101</h3>
+                    <p>Discover the world of open source and understand how you can contribute.</p>
+                    <a href="registration.html" class="register-btn">Register ↗</a>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                     alt="Web development workspace with a laptop">
+
+                <div class="card-content">
+                    <span class="event-label">HANDS-ON</span>
+                    <h3>Web Dev Sprint</h3>
+                    <p>Explore HTML and CSS by creating a simple website from scratch.</p>
+                    <a href="registration.html" class="register-btn">Register ↗</a>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=700"
+                     alt="Computer screen showing a terminal">
+
+                <div class="card-content">
+                    <span class="event-label">TECH SESSION</span>
+                    <h3>Linux Lab</h3>
+                    <p>Get familiar with Linux commands and discover the power of the terminal.</p>
+                    <a href="registration.html" class="register-btn">Register ↗</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <p class="tagline">WE'D LOVE TO HEAR FROM YOU</p>
+            <h2>Have an idea?<br>Let's talk.</h2>
+            <p>
+                Interested in technology, collaboration or joining
+                our activities? Connect with the FOSS Club community.
+            </p>
+
+            <a href="https://github.com/FOSSCLUB-LBSITW"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-button">Visit our GitHub ↗</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FOSS Club · LBSITW</p>
+        <p>Built with curiosity and a little bit of code.</p>
+    </footer>
 
 </body>
 </html>
