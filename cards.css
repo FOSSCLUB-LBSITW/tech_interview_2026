@@ -1,0 +1,86 @@
+#events {
+  width: 92%;
+  max-width: 1150px;
+  margin: 50px auto;
+}
+
+#events h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.event-grid .card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+  background: white;
+  color: #16274b;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px #16376914;
+}
+
+.card .event-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 21px;
+  margin: 18px 0 8px;
+}
+
+.card p {
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.card .date {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2556b3;
+  margin-bottom: 10px;
+}
+
+.card .register {
+  align-self: stretch;
+  margin-top: auto;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.card .register:hover {
+  background: #1e40af;
+}
+
+@media (max-width: 1000px) {
+  .event-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

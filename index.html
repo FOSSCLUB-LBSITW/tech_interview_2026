@@ -1,31 +1,58 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FOSS Club Events</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cards.css">
 </head>
 <body>
-
   <header>
     <h1>FOSS Club</h1>
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Events</a>
-      <a href="#">Contact</a>
+      <a href="index.html">Home</a>
+      <a href="#events.html">Events</a>
+      <a href="contact.html">Contact Us</a>
     </nav>
   </header>
 
+  <main id="events">
     <h2>Upcoming Events</h2>
-
+    <div class="event-grid">
 
       <div class="card">
-        <h3>GIT HUB Basics</h3>
-        <p class="date">April 10, 2026</p>
-        <p>Learn basics of GIT HUB</p>
-        <button>Register</button>
+        <img class="event-icon" src="git.svg" >
+        <h3>GitHub Basics</h3>
+        <p class="date">January 10, 2027</p>
+        <p>Learn to create a repository, commit changes and open a pull request.</p>
+        <a class="register" href="register.html" aria-label="Register for GitHub Basics">Register</a>
       </div>
 
+      <div class="card">
+        <img class="event-icon" src="ui.svg">
+        <h3>UI Arena</h3>
+        <p class="date">January 15, 2027</p>
+        <p>Compete in the ultimate UI design challenge.</p>
+        <a class="register" href="register.html" aria-label="Register for UI Arena">Register</a>
+      </div>
+
+      <div class="card">
+        <img class="event-icon" src="linux.svg" >
+        <h3>Linux Launchpad</h3>
+        <p class="date">January 20, 2027</p>
+        <p>Try your first terminal commands and explore the Linux file system.</p>
+        <a class="register" href="register.html" aria-label="Register for Linux Launchpad">Register</a>
+      </div>
+
+      <div class="card">
+        <img class="event-icon" src="web.svg" >
+        <h3>Web Sprint</h3>
+        <p class="date">January 25, 2027</p>
+        <p>Team up to build a responsive webpage using HTML and CSS.</p>
+        <a class="register" href="register.html" aria-label="Register for Web Sprint">Register</a>
+      </div>
+    </div>
+  </main>
 </body>
 </html>

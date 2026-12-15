@@ -56,4 +56,24 @@ button {
   border-radius: 5px;
   cursor: pointer;
 }
+.card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
 
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("gears.webp");
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: 0.4s;
+    z-index: -1;
+}
+
+.card:hover::before {
+    opacity: 0.4;
+}
